@@ -1,6 +1,6 @@
 ---
 name: install-minimax-h3-local
-description: Inspect, research, install, verify, launch, operate, and benchmark a local MiniMax-H3 ComfyUI runtime on Windows/NVIDIA, including RTX 50-series and the measured RTX 5080 16GB stack. Use for host fit, official downloads, hashes, launchers, native H3 nodes, UI/API generation, H3 modes, VRAM troubleshooting, optional acceleration isolation, or Motion Context continuation. This skill owns the runtime; use h3-prompt-writing for exact prompts and video-generation for production, evaluation, post, and delivery.
+description: Inspect, research, install, verify, launch, operate, and benchmark a local MiniMax-H3 ComfyUI runtime on Windows/NVIDIA, including RTX 50-series and the measured RTX 5080 16GB stack. Use for host fit, official downloads, hashes, launchers, native H3 nodes, UI/API generation, H3 modes, VRAM troubleshooting, optional acceleration isolation, or Motion Context continuation. This skill owns the runtime; use MiniMax's official h3-prompt-writing for current syntax, h3-production-prompt-compiler for production constraints, and video-generation for evaluation, post, and delivery.
 ---
 
 # Install MiniMax-H3 locally
@@ -10,7 +10,8 @@ Deliver a working independent H3 runtime and prove it with decoded media. Server
 ## Three-skill contract
 
 - This skill owns host inspection, installation, model integrity, launch, ComfyUI graph/API operation, runtime benchmarking, and H3-specific continuation nodes.
-- `h3-prompt-writing` owns exact mode-specific prompt syntax.
+- MiniMax's official `h3-prompt-writing` owns current mode-specific prompt syntax; install it from `https://github.com/MiniMax-AI/MiniMax-H3` when authorized and absent.
+- `h3-production-prompt-compiler` adds shot contracts, forbidden outcomes, anti-leak roles, and QA gates without overriding the official schema.
 - `video-generation` owns production planning, experimental records, semantic/audio evaluation, multi-shot assembly, upscaling, captions, lip sync, and delivery.
 
 ## Respect scope

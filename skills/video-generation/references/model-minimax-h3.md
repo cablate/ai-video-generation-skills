@@ -1,6 +1,6 @@
 # MiniMax-H3 distilled model record
 
-This is the decision document for the locally tested H3 family. It intentionally avoids repeating the 74 structured records in `benchmark-dataset.json`; use the dataset when exact experiment parameters or chronology are needed. Runtime/install/API details live in `install-minimax-h3-local`; prompt syntax lives in `h3-prompt-writing`; measured 5080 resources live in `hardware-rtx5080-16gb.md`.
+This is the decision document for the locally tested H3 family. It intentionally avoids repeating the 74 structured records in `benchmark-dataset.json`; use the dataset when exact experiment parameters or chronology are needed. Runtime/install/API details live in `install-minimax-h3-local`; current syntax comes from MiniMax's official `h3-prompt-writing`, production constraints from `h3-production-prompt-compiler`, and measured 5080 resources from `hardware-rtx5080-16gb.md`.
 
 ## Proven implementation
 
