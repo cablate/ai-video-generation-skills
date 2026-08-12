@@ -1,4 +1,4 @@
 interface:
-  display_name: "Video Generation Engineering"
-  short_description: "Plan, test, assemble, and deliver controllable video"
-  default_prompt: "Use $video-generation to turn this brief into an approved production plan, controlled generation workflow, evidence-backed evaluation, deterministic edit/audio/graphics, and validated delivery."
+  display_name: "AI 影片生成工程"
+  short_description: "規劃、測試、剪輯並交付可控、可驗收且可重現的 AI 影片"
+  default_prompt: "使用 $video-generation 把這份需求轉成可核准的製作計畫、受控生成流程、證據式驗收、確定性後製與平台交付版本。"

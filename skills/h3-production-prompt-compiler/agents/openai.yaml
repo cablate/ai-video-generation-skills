@@ -1,4 +1,4 @@
 interface:
-  display_name: "H3 Production Prompt Compiler"
-  short_description: "Add production constraints and QA to official H3 prompts"
-  default_prompt: "Use $h3-production-prompt-compiler to turn this approved shot contract into a production-ready H3 prompt using the official H3 schema."
+  display_name: "H3 生產提示詞編譯器"
+  short_description: "依官方 H3 格式加入生產約束、禁止事項與生成後驗收"
+  default_prompt: "使用 $h3-production-prompt-compiler，依官方 H3 格式把已核准的鏡頭需求編譯成具生產約束與驗收門檻的提示詞。"
