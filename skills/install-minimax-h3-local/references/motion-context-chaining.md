@@ -21,6 +21,7 @@ Do not install it beside MiniMax H3 Motion Director or another pack that patches
 1. Preserve the stable ComfyUI checkout and its 8188 custom-node directory.
 2. Resolve the current upstream HEAD and version from `https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context`.
 3. Pin a reviewed commit. The locally tested version is `v0.2.0`, commit `c140ae99b8c38f782ebd8564c267b42aacade6a4`.
+   Upstream `v0.3.0`, commit `658ba11a13f1c0636239bff1adbbee12385da690`, was released on 2026-08-12. It is not yet locally promoted. Its new `last_frame` passthrough, seam-probe node, and 24-frame audio-context default require a fresh sandbox proof; do not overwrite or relabel the v0.2.0/22-frame evidence below.
 4. Run the upstream mock, node, payload, level-step, and freeze self-tests before GPU work.
 5. Create a separate ComfyUI base directory with its own `custom_nodes`, input, output, temp, user, and SQLite database. Point `--models-directory` at the verified stable model directory and use another localhost port.
 6. Junction or copy exactly one pinned Motion Context checkout into the sandbox `custom_nodes` directory.

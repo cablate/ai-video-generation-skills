@@ -144,6 +144,13 @@ ComfyUI source-checkout isolation note: a newer source tree can start against an
 
 Do not stack cache, Turbo/W4A8, Sage/Sol-Attn/Spectrum, prompt rewriting, and a new ComfyUI commit in one comparison. Promote only a quality-adjusted win with version and applicability boundaries.
 
+### 2026-08-12 upstream refresh
+
+- ComfyUI v0.32.0 now contains H3 VAE chunked I/O (`2a68ce3`), `VAEDecodeTiled` NestedTensor handling (`6233790c`), and a transformer attention peak-memory fix (`62b3c94b`). The VAE path was already locally decode-compatible but neutral at 0.4MP; the other two are upstream-only. Validate them in an isolated v0.32.0 checkout on a 15-second or near-native-canvas case before changing stable 8188.
+- Spectrum v0.2.6 (`1a8930d6`) adds native ER-SDE support to ordinary forecasting and default offline replay. Upstream reports a real H3 run and a four-version ComfyUI matrix; replay fails closed when custom stateful noise callables are present. Keep v0.2.5 as the local evidence pin until matched ER-SDE A/B testing measures full-job time, peak, dense-frame quality, playback, and audio.
+- Motion Context v0.3.0 (`658ba11a`) preserves final-frame anchors, adds an in-graph seam probe, and defaults `audio_context_length` to 24. Test it as a new workflow version; never mix its 24-frame trim math with the local v0.2.0/22-frame chain records.
+- The Comfy-Org weight README updated on 2026-08-09: the NVFP4 text encoder is not restricted to Blackwell, INT8 ConvRot is preferred when PyTorch with CUDA 13.0 is available, and FP8 scaled is a fallback. This is official selection guidance, not proof that another GPU has enough VRAM or reproduces 5080 performance.
+
 ## 9. Post-generation handoff
 
 Use the canonical `video-generation` tools rather than duplicated runtime copies:

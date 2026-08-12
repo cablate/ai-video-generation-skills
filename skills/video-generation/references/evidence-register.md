@@ -1,6 +1,6 @@
 # External evidence register
 
-Snapshot: 2026-08-11. This register keeps public provenance and the claim boundary. It is not a chronological work log; local measurements are authoritative only in `benchmark-dataset.json` and the distilled model/hardware decision references. Browse current primary sources again before installation, model selection, licensing, or compatibility decisions.
+Snapshot: 2026-08-12. This register keeps public provenance and the claim boundary. It is not a chronological work log; local measurements are authoritative only in `benchmark-dataset.json` and the distilled model/hardware decision references. Browse current primary sources again before installation, model selection, licensing, or compatibility decisions.
 
 ## Evidence hierarchy
 
@@ -18,13 +18,13 @@ Do not convert popularity, a creator's screenshot, a queue success, or a workflo
 | --- | --- | --- |
 | [Official MiniMax H3 overview](https://minimaxi.com/blog/minimax-h3) | native multimodal/reference capabilities and intended prompt organization | official context; exact local behavior is separately benchmarked |
 | [Official ComfyUI MiniMax H3 workflows](https://docs.comfy.org/tutorials/video/minimax/minimax-h3) | native T2V/I2V/R2V wiring, 1MP canvas guidance, 17k+5 duration grid, reference limits, and separate Ref2VA checkpoint | current primary source; corrected local model-route boundary on 2026-08-11 |
-| [Official Comfy-Org MiniMax-H3 weights](https://huggingface.co/Comfy-Org/MiniMax-H3) | exact FL2VA/Ref2VA model artifacts and prompt guides | Ref2VA checkpoint downloaded, SHA-256 verified, loader-selected, and matched 6/12/20-step image-role replication completed; video/audio roles and close identity pending |
+| [Official Comfy-Org MiniMax-H3 weights](https://huggingface.co/Comfy-Org/MiniMax-H3) | exact artifacts and prompt guides; 2026-08-09 README says NVFP4 is not Blackwell-only, prefers INT8 ConvRot with PyTorch/CUDA 13.0, and uses FP8 scaled as fallback | Ref2VA checkpoint is locally verified; model-choice note is upstream guidance, not a cross-GPU benchmark |
 | [Official ComfyUI workflow templates](https://github.com/Comfy-Org/workflow_templates) | current native node topology, subgraph UX, model metadata, resolution and duration helpers | commit `757d7245` inspected locally; core sampler path matches baseline, so improvements are workflow safety/ergonomics rather than proven quality gain |
 | [ComfyUI NVIDIA optimization post](https://blog.comfy.org/p/new-comfyui-optimizations-for-nvidia) | pinned-memory/async-offload rationale | isolated local 0.4MP A/B was decoded exact but time-neutral; stable 32GB host keeps pinned disabled |
 | [松音 / DSLab H3 fast mode](https://dslab.tw/h3-fastmode) and [follow-up](https://dslab.tw/h3-fastmode-2) | creator-tested acceleration/workflow ideas | valuable discovery source, not automatic install authority; each layer is isolated and A/B tested |
 | [H3 FirstBlockCache](https://github.com/duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache) | block-cache acceleration | pinned commit locally tested; Safe is quality-adjusted candidate, not lossless/VRAM mode |
 | [H3 Turbo](https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo) | distilled/Turbo path | node 1.2.3 commit `55fee864` and v4-600 EMA locally tested on pinned ComfyUI `2a68ce3`; Turbo-6 saved 52.4% versus native-20 in both low-motion pottery and fast football/contact-audio T2VA cases; event readability survived, but it was not lossless or low-VRAM and strict football object/physics gates failed in both arms; pinned isolated candidate only |
-| [Spectrum H3](https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3) | approximate feature-forecast acceleration with corrected offline audio path | v0.2.5 commit `4b9a7d1` source/tests inspected; two isolated same-seed A/Bs saved 25.6/26.8%, with one broad low-motion gate pass, changed audiovisual trajectories, and non-monotonic peak VRAM |
+| [Spectrum H3](https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3) | approximate feature-forecast acceleration with corrected offline audio path | v0.2.5 commit `4b9a7d1` is locally tested; upstream v0.2.6 `1a8930d6` adds native ER-SDE and guarded replay, but remains external until pinned local A/B |
 | [MAINodes Motion Lab](https://github.com/matlowai/ComfyUI-MAINodes) | partial-denoise V2V test-time de-roping for fast-motion smear | source inspected; corrective second pass, not a default generation accelerator; locally unrun |
 | [H3 Promptor](https://github.com/1038lab/Comfyui-Minimax-H3-Promptor) | prompt assembly helper | helper output requires independent required-section validation; ergonomics is not image-quality proof |
 
