@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run MiniMax-H3 Locally"
+  short_description: "Install, verify, launch, and benchmark local H3"
+  default_prompt: "Use $install-minimax-h3-local to inspect this Windows/NVIDIA host, build or verify an isolated MiniMax-H3 ComfyUI runtime, and prove it with one decoded benchmark render."

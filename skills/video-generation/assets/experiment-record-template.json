@@ -1,0 +1,44 @@
+{
+  "experiment_id": "YYYYMMDD-model-question-seed",
+  "recorded_at": "YYYY-MM-DDTHH:MM:SS+TZ",
+  "research_question": "",
+  "hypothesis": null,
+  "knowledge_scope": "model_agnostic_hypothesis",
+  "evidence_level": "hypothesis",
+  "task": {"type": "T2V", "category": ""},
+  "system": {
+    "model": {"name": "", "family": null, "version": null, "architecture": null},
+    "workflow": {"name": "", "version": null},
+    "hardware": {"gpu": null, "vram_mib": null, "ram_mib": null, "os": null},
+    "runtime": {"application": null, "application_version": null, "python": null, "framework": null}
+  },
+  "inputs": {"prompt": null, "negative_prompt": null, "references": []},
+  "parameters": {
+    "seed": null, "steps": null, "cfg": null, "sampler": null, "scheduler": null,
+    "resolution": {"width": null, "height": null}, "fps": null, "frames": null,
+    "duration_requested_s": null, "quantization": null, "loras": [], "custom_nodes": [],
+    "model_specific": {}
+  },
+  "performance": {
+    "success": false, "generation_time_s": null, "model_load_time_s": null,
+    "vram_peak_mib": null, "ram_peak_mib": null, "gpu_utilization_percent": null,
+    "technical_error": null
+  },
+  "output": {
+    "path": null, "duration_s": null, "video_codec": null, "audio_codec": null,
+    "audio_channels": null, "audio_sample_rate": null, "file_size_bytes": null
+  },
+  "evaluation": {
+    "scores": {
+      "visual_quality": null, "prompt_adherence": null, "motion_quality": null,
+      "motion_naturalness": null, "temporal_consistency": null, "character_consistency": null,
+      "object_consistency": null, "camera_control": null, "composition": null,
+      "lighting": null, "physics_contact": null, "artifact_rate": null, "detail": null,
+      "style_fidelity": null, "commercial_readiness": null
+    },
+    "notes": null,
+    "method": []
+  },
+  "findings": {"observations": [], "failure_codes": [], "conclusion": null, "next_step": null},
+  "provenance": {"source_type": "local_experiment", "source_paths": [], "external_urls": []}
+}

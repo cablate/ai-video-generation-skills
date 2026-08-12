@@ -1,0 +1,76 @@
+{
+  "suite": "h3-aspect-complexity-2026-08-08",
+  "duration": 5,
+  "cases": [
+    {
+      "id": "ugc_native_9x16",
+      "category": "social_ugc",
+      "format": "official_base_structure",
+      "comparison_group": "aspect_ratio",
+      "action_complexity": 2,
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "inspection_mode": "native_9x16",
+      "seed": 804291673502118,
+      "output_prefix": "benchmark_round2/H3_ugc_native_9x16",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action native vertical social product video, one continuous natural handheld medium shot frames one clearly adult fictional woman in her early thirties seated at a bright kitchen table. She wears a simple green sweater and remains the same person throughout. One open plain kraft-paper package and one compact unbranded matte-black desk lamp stay centered in the vertical composition. The camera shakes slightly with small amplitude as she lifts the lamp from the open package, places it upright on the table, and presses its single button once. The lamp emits a warm glow and she gives one restrained pleased smile while looking at it. Her face, two hands, clothing, package, lamp geometry, table, and room remain consistent. No cuts, speech, extra people, extra hands, duplicated products, text, logo, exaggerated reaction, frame-within-frame, side pillars, or object morphing occur.\n\noverall_soundscape: Natural kitchen room tone continues beneath cardboard rustling, one soft object placement on wood, one button click, and the faint electrical onset of the lamp.\n\nnon_diegetic_music: A minimal muted-pluck rhythm at a moderate tempo with one short warm synth tone when the lamp turns on."
+    },
+    {
+      "id": "ugc_cropsafe_16x9",
+      "category": "social_ugc",
+      "format": "official_base_structure",
+      "comparison_group": "aspect_ratio",
+      "action_complexity": 2,
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "inspection_mode": "center_9x16_crop",
+      "seed": 804291673502118,
+      "output_prefix": "benchmark_round2/H3_ugc_cropsafe_16x9",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action widescreen social product video, one continuous natural handheld medium shot shows one clearly adult fictional woman in her early thirties seated at a bright kitchen table. She wears a simple green sweater and remains the same person throughout. Keep her face, both hands, one open plain kraft-paper package, and one compact unbranded matte-black desk lamp entirely inside the central 9:16 crop-safe region at all times while the kitchen background extends naturally to both sides. The camera shakes slightly with small amplitude without moving the critical action outside the center as she lifts the lamp from the open package, places it upright on the table, and presses its single button once. The lamp emits a warm glow and she gives one restrained pleased smile while looking at it. Her face, two hands, clothing, package, lamp geometry, table, and room remain consistent. No cuts, speech, extra people, extra hands, duplicated products, text, logo, exaggerated reaction, drawn crop guides, frame-within-frame, side pillars, or object morphing occur.\n\noverall_soundscape: Natural kitchen room tone continues beneath cardboard rustling, one soft object placement on wood, one button click, and the faint electrical onset of the lamp.\n\nnon_diegetic_music: A minimal muted-pluck rhythm at a moderate tempo with one short warm synth tone when the lamp turns on."
+    },
+    {
+      "id": "lamp_complexity_1",
+      "category": "social_product",
+      "format": "official_base_structure",
+      "comparison_group": "action_complexity",
+      "action_complexity": 1,
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "inspection_mode": "full_frame",
+      "seed": 447182036501229,
+      "output_prefix": "benchmark_round2/H3_lamp_complexity_1",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action product demonstration, one continuous steady medium-close shot frames one compact unbranded matte-black desk lamp already standing on a pale oak desk. One clearly adult fictional woman's right hand enters from the right and remains anatomically consistent. The lamp retains the same base, stem, shade, button, and position throughout. The camera performs a Push In with small amplitude at slow speed as her index finger presses the single button once; the lamp changes from off to a clear warm glow and remains steadily illuminated for the final two seconds. No other action occurs. No cuts, face, extra hands, extra lamps, text, logo, changing geometry, flicker, or object morphing occur.\n\noverall_soundscape: Quiet room tone continues beneath one precise fingertip contact, one soft button click, and a faint electrical onset synchronized with the light.\n\nnon_diegetic_music: One restrained low electronic pulse followed by a sustained warm synth tone that fades at the end."
+    },
+    {
+      "id": "lamp_complexity_2",
+      "category": "social_product",
+      "format": "official_base_structure",
+      "comparison_group": "action_complexity",
+      "action_complexity": 2,
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "inspection_mode": "full_frame",
+      "seed": 447182036501229,
+      "output_prefix": "benchmark_round2/H3_lamp_complexity_2",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action product demonstration, one continuous steady medium-close shot frames one open plain kraft-paper package on a pale oak desk and one compact unbranded matte-black desk lamp inside it. One clearly adult fictional woman's two hands enter naturally and remain anatomically consistent. The lamp retains the same base, stem, shade, and button throughout. The camera performs a Push In with small amplitude at slow speed as she lifts the lamp straight out of the open package and places it upright at the center of the desk. She removes her hands and the lamp remains stable in the final position. No other action occurs. No cuts, face, extra hands, duplicated lamps, text, logo, changing geometry, or object morphing occur.\n\noverall_soundscape: Quiet room tone continues beneath soft cardboard contact, a gentle lift, and one muted placement sound on wood.\n\nnon_diegetic_music: A minimal muted-pluck rhythm at a moderate tempo ending with one soft low note as the lamp settles."
+    },
+    {
+      "id": "lamp_complexity_3",
+      "category": "social_product",
+      "format": "official_base_structure",
+      "comparison_group": "action_complexity",
+      "action_complexity": 3,
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "inspection_mode": "full_frame",
+      "seed": 447182036501229,
+      "output_prefix": "benchmark_round2/H3_lamp_complexity_3",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action product demonstration, one continuous natural handheld medium shot frames one closed plain kraft-paper package on a pale oak desk. One clearly adult fictional woman in her early thirties wearing a simple green sweater remains the same person throughout. One compact unbranded matte-black desk lamp retains the same base, folding stem, shade, and button. The camera shakes slightly with small amplitude as she opens the package flap, removes the lamp, unfolds and extends its hinged stem, places it upright on the desk, presses its single button once, and reacts with a restrained pleased smile while looking at the warm light. All actions finish clearly within five seconds. Her face, two hands, clothing, package, lamp geometry, desk, and room remain consistent. No cuts, extra people, extra hands, duplicated lamps, text, logo, exaggerated reaction, skipped action, changing geometry, or object morphing occur.\n\noverall_soundscape: Quiet room tone continues beneath cardboard opening, object handling, one soft hinge click, one placement sound, one button click, and the faint electrical onset of the lamp.\n\nnon_diegetic_music: A light muted-pluck rhythm at a moderate tempo with short accents for the hinge, placement, and light activation, ending on a warm sustained tone."
+    }
+  ]
+}

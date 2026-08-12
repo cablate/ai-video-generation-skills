@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Generation Engineering"
+  short_description: "Plan, test, assemble, and deliver controllable video"
+  default_prompt: "Use $video-generation to turn this brief into an approved production plan, controlled generation workflow, evidence-backed evaluation, deterministic edit/audio/graphics, and validated delivery."

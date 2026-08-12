@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "project_id": "project-001",
+    "title": "Untitled production",
+    "status": "planning",
+    "delivery": {
+      "duration_s": 5.0,
+      "fps": 24,
+      "width": 864,
+      "height": 480,
+      "aspect_ratio": "16:9",
+      "language": "zh-Hant",
+      "platform": "unspecified",
+      "audio_policy": "replace generated clip audio with an approved program master",
+      "text_policy": "render exact text, captions, logos, prices, UI, and CTA deterministically in post"
+    }
+  },
+  "script_contract": {
+    "audience": "Describe the intended audience.",
+    "objective": "Describe the audience response this production must cause.",
+    "premise": "Describe the production in one sentence.",
+    "final_takeaway": "Describe the final idea, image, or sound the audience retains.",
+    "approved_spoken_text": [],
+    "approved_on_screen_text": [],
+    "restrictions": []
+  },
+  "director_book": {
+    "point_of_view": "Describe whose experience organizes the sequence.",
+    "visual_strategy": "Describe the restrained image language used to express the script.",
+    "camera_policy": "Use one motivated camera behavior per generated shot; locked is an explicit choice.",
+    "editing_policy": "Use motivated hard cuts unless a different transition has an explicit story function.",
+    "sound_strategy": "Use one approved spatial bed per continuous scene plus deliberate dialogue, foley, effects, music, and silence.",
+    "low_ai_look_priorities": [
+      "observable cause and effect",
+      "credible performance and physical contact",
+      "stable identity, state, geography, and light",
+      "motivated camera and edit",
+      "deterministic text and graphics"
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": "location01",
+      "type": "location",
+      "name": "Primary location",
+      "status": "planned",
+      "invariants": [
+        "fixed geography",
+        "fixed time of day",
+        "fixed light direction"
+      ],
+      "approved_reference_paths": [],
+      "state_variants": []
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "beat01",
+      "order": 1,
+      "purpose": "Deliver one audience-visible change.",
+      "opening_state": "Describe what the audience knows and sees before the beat.",
+      "change": "Describe the observable action, information, or emotional change.",
+      "closing_state": "Describe the held consequence that the next beat inherits."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot01",
+      "beat_id": "beat01",
+      "story_function": "Express beat01 with one readable action and held consequence.",
+      "cut_frames": 120,
+      "generate_frames": 124,
+      "mode": "I2V",
+      "opening_state": "Match beat01 opening state and approved location canon.",
+      "blocking": {
+        "start": "Describe subject, object, and geography at frame 0.",
+        "motion": "Describe one dominant visible action.",
+        "end": "Describe the stable state that must be held for the cut."
+      },
+      "framing": {
+        "shot_size": "medium",
+        "angle": "eye level",
+        "composition": "Describe the subject placement, headroom, look room, and delivery-safe areas."
+      },
+      "camera": {
+        "locked": true,
+        "dominant_behavior": "locked",
+        "motivation": "Preserve readable action and continuity."
+      },
+      "continuity": {
+        "chain_in": "sequence-start",
+        "chain_out": "beat01-consequence-held",
+        "asset_refs": [
+          "location01"
+        ],
+        "screen_direction": "neutral",
+        "intentional_discontinuity": false,
+        "risk_flags": []
+      },
+      "keyframes": {
+        "first": {
+          "path": null,
+          "status": "pending"
+        },
+        "last": {
+          "path": null,
+          "status": "not_required"
+        },
+        "keyframe_exemption": null
+      },
+      "prompt": {
+        "positive": "Write visible subject, setting, one action, camera, timing, audio intent, and held end state.",
+        "negative_constraints": [
+          "no generated text",
+          "no identity or object-count changes",
+          "no unmotivated camera drift"
+        ]
+      },
+      "sound": {
+        "generated_audio_disposition": "discard",
+        "dialogue_or_narration": null,
+        "foley": [],
+        "effects": [],
+        "ambience_bed": "Use the approved continuous scene ambience in post."
+      },
+      "acceptance_gates": [
+        "story function is readable without explanatory captions",
+        "identity, object count, geography, and light match canon",
+        "opening action and held end state are present",
+        "no pseudo-text, morph transition, or unmotivated camera drift"
+      ],
+      "status": "planned",
+      "attempts": []
+    }
+  ],
+  "sound_plan": {
+    "dialogue_or_narration_master": null,
+    "continuous_ambience_beds": [],
+    "music_master": null,
+    "silence_is_authored": true,
+    "clip_audio_default": "discard",
+    "loudness_target": null,
+    "true_peak_ceiling": null
+  },
+  "edit_plan": {
+    "shot_order": [
+      "shot01"
+    ],
+    "transitions": [
+      {
+        "after_shot": "shot01",
+        "type": "end",
+        "motivation": "program end"
+      }
+    ],
+    "graphics_and_text_in_post": true,
+    "approved_audio_replaces_clip_audio": true,
+    "animatic_path": null
+  },
+  "approvals": {
+    "brief": "pending",
+    "script": "pending",
+    "canon": "pending",
+    "storyboard": "pending",
+    "animatic": "pending",
+    "renders": "pending",
+    "cut": "pending",
+    "delivery": "pending"
+  }
+}

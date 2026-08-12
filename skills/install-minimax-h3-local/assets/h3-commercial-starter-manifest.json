@@ -1,0 +1,48 @@
+{
+  "suite": "h3-commercial-starter-2026-08-08",
+  "duration": 5,
+  "width": 864,
+  "height": 480,
+  "cases": [
+    {
+      "id": "product_legacy",
+      "category": "studio_product",
+      "format": "legacy_natural_language",
+      "seed": 620841937551204,
+      "output_prefix": "benchmark/H3_product_legacy",
+      "prompt": "Premium live-action studio product advertisement for an unbranded frosted-glass perfume bottle with a matte silver cap on a dark wet stone pedestal. One continuous five-second macro shot. The bottle remains physically consistent and centered while the camera slowly arcs from front-left to front-right. A narrow band of warm light travels across the glass, revealing condensation and a single droplet sliding down the side. At the end the cap makes one small precise quarter turn and settles. Restrained luxury lighting, realistic glass, liquid and metal materials, shallow depth of field. Synchronized droplet, soft mechanical click and quiet studio ambience, with sparse low electronic music. No cuts, no hands, no people, no text, no label, no logo, no extra bottles, no morphing, no changing bottle shape."
+    },
+    {
+      "id": "product_official",
+      "category": "studio_product",
+      "format": "official_base_structure",
+      "seed": 620841937551204,
+      "output_prefix": "benchmark/H3_product_official",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action premium studio product advertisement, a macro medium-close shot frames one unbranded frosted-glass perfume bottle with a matte silver cap centered on a dark wet stone pedestal. The bottle retains the same proportions, glass thickness, cap shape, position, and lighting throughout the shot. The camera performs an Arc Shot with small amplitude at slow speed from front-left to front-right while a narrow band of warm light moves across the glass. Condensation remains attached to the surface and one droplet slides continuously down the right side. Near the end, the silver cap makes one small precise quarter turn and stops while the bottle remains stationary. No cuts, hands, people, labels, logos, extra bottles, shape changes, or object morphing occur.\n\noverall_soundscape: Quiet studio room tone continues beneath the faint movement of the droplet. The cap produces one soft, precise mechanical click near the end.\n\nnon_diegetic_music: Sparse low electronic pulses at a slow tempo with a single soft metallic accent, fading out at the end."
+    },
+    {
+      "id": "food_official",
+      "category": "food_beverage",
+      "format": "official_base_structure",
+      "seed": 173086425719530,
+      "output_prefix": "benchmark/H3_food_coffee",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action food commercial, a close three-quarter view frames a clean white ceramic cup on a walnut cafe counter while only the hands of an adult barista enter from the upper right holding a stainless-steel pitcher. The camera performs a Push In with small amplitude at slow speed as one continuous stream of steamed milk pours into dark espresso. The liquid level rises naturally, crema folds outward, and a simple centered heart pattern forms without spilling. The same cup, hands, pitcher, counter, and lighting remain consistent. The pour stops cleanly and the pitcher lifts away as steam continues rising. No cuts, extra hands, duplicated cups, changing vessels, text, logos, or impossible liquid motion occur.\n\noverall_soundscape: A steady milk stream blends with quiet cafe ambience, a distant grinder, and a soft ceramic contact sound as the cup remains on the counter. The pouring sound stops cleanly when the pitcher lifts away.\n\nnon_diegetic_music: A light brushed-drum rhythm at a moderate tempo with sparse upright-bass notes, ending on a soft cymbal tap."
+    },
+    {
+      "id": "ugc_official",
+      "category": "social_ugc",
+      "format": "official_base_structure",
+      "seed": 804291673502118,
+      "output_prefix": "benchmark/H3_ugc_unboxing",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action vertical-social style captured inside a horizontal frame, a natural handheld medium shot shows one clearly adult fictional woman in her early thirties seated at a bright kitchen table with one plain kraft-paper package in front of her. She wears a simple green sweater and remains the same person throughout. The camera shakes slightly with small amplitude as she opens the already-cut top flap, removes one compact unbranded matte-black desk lamp, places it upright on the table, and taps its single button once. The lamp emits a warm glow and she reacts with one natural pleased smile while looking at the lamp rather than the camera. Her two hands, the package, lamp, table, clothing, and room remain consistent. No cuts, speech, extra people, extra hands, duplicated products, text, logo, exaggerated reaction, or product morphing occur.\n\noverall_soundscape: Natural kitchen room tone continues beneath cardboard rustling, one soft object placement on wood, a quiet button click, and the faint electrical onset of the lamp.\n\nnon_diegetic_music: A minimal muted-pluck rhythm at a moderate tempo with a short warm synth tone when the lamp turns on."
+    },
+    {
+      "id": "interior_official",
+      "category": "architecture_interior",
+      "format": "official_base_structure",
+      "seed": 348170965424806,
+      "output_prefix": "benchmark/H3_interior_lighting",
+      "prompt": "integrated_multimodal_description: [Shot 1] Live-action architectural visualization, a wide symmetrical shot frames one modern living room with pale oak flooring, a low beige sofa, one dark stone coffee table, floor-to-ceiling windows, and no people. The room geometry, furniture placement, materials, and exterior skyline remain fixed. The camera performs a Truck Right with small amplitude at slow speed while the environment transitions continuously from cool late-afternoon daylight to early evening. The daylight outside dims gradually; one floor lamp and two concealed ceiling light strips switch on in a clear sequence, producing warm reflections on the table and floor without changing the furniture. Curtains move slightly from indoor airflow. No cuts, furniture movement, new objects, geometry changes, text, logos, impossible reflections, or sudden time jump occur.\n\noverall_soundscape: Quiet interior room tone continues with distant city traffic through the closed windows, a faint curtain rustle, and three subtle electrical clicks synchronized with the lights turning on.\n\nnon_diegetic_music: Slow sustained synthesizer chords with a soft low pulse, increasing slightly in volume as the room lights activate and fading at the end."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.codex/video-generation/benchmark-record.schema.json",
+  "title": "Cross-model video generation benchmark record",
+  "type": "object",
+  "required": [
+    "experiment_id", "recorded_at", "research_question", "hypothesis",
+    "knowledge_scope", "evidence_level", "task", "system", "inputs",
+    "parameters", "performance", "output", "evaluation", "findings", "provenance"
+  ],
+  "properties": {
+    "experiment_id": {"type": "string", "minLength": 1},
+    "recorded_at": {"type": "string"},
+    "research_question": {"type": "string"},
+    "hypothesis": {"type": ["string", "null"]},
+    "knowledge_scope": {
+      "enum": ["model_agnostic_hypothesis", "model_family", "model_specific", "workflow_specific", "hardware_specific", "external_claim"]
+    },
+    "evidence_level": {
+      "enum": ["external_claim", "understood", "observation", "hypothesis", "locally_reproduced", "locally_benchmarked", "cross_model_tested", "generalized", "recommended"]
+    },
+    "task": {
+      "type": "object",
+      "required": ["type", "category"],
+      "properties": {
+        "type": {"enum": ["T2V", "I2V", "FL2V", "L2V", "V2V", "editing", "extension", "animation", "audio_driven", "lip_sync", "upscale", "interpolation", "delivery", "other"]},
+        "category": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "system": {
+      "type": "object",
+      "required": ["model", "workflow", "hardware", "runtime"],
+      "properties": {
+        "model": {"type": "object"},
+        "workflow": {"type": "object"},
+        "hardware": {"type": "object"},
+        "runtime": {"type": "object"}
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "required": ["prompt", "negative_prompt", "references"],
+      "properties": {
+        "prompt": {"type": ["string", "null"]},
+        "negative_prompt": {"type": ["string", "null"]},
+        "references": {"type": "array"}
+      },
+      "additionalProperties": true
+    },
+    "parameters": {
+      "type": "object",
+      "required": ["seed", "steps", "cfg", "sampler", "scheduler", "resolution", "fps", "frames", "duration_requested_s", "quantization", "loras", "custom_nodes", "model_specific"],
+      "properties": {
+        "seed": {"type": ["integer", "null"]},
+        "steps": {"type": ["integer", "null"]},
+        "cfg": {"type": ["number", "null"]},
+        "sampler": {"type": ["string", "null"]},
+        "scheduler": {"type": ["string", "null"]},
+        "resolution": {
+          "type": "object",
+          "required": ["width", "height"],
+          "properties": {
+            "width": {"type": ["integer", "null"]},
+            "height": {"type": ["integer", "null"]}
+          }
+        },
+        "fps": {"type": ["number", "null"]},
+        "frames": {"type": ["integer", "null"]},
+        "duration_requested_s": {"type": ["number", "null"]},
+        "quantization": {"type": ["string", "null"]},
+        "loras": {"type": "array"},
+        "custom_nodes": {"type": "array"},
+        "model_specific": {"type": "object"}
+      },
+      "additionalProperties": true
+    },
+    "performance": {
+      "type": "object",
+      "required": ["success", "generation_time_s", "model_load_time_s", "vram_peak_mib", "ram_peak_mib", "gpu_utilization_percent", "technical_error"],
+      "properties": {
+        "success": {"type": "boolean"},
+        "generation_time_s": {"type": ["number", "null"]},
+        "model_load_time_s": {"type": ["number", "null"]},
+        "vram_peak_mib": {"type": ["number", "null"]},
+        "ram_peak_mib": {"type": ["number", "null"]},
+        "gpu_utilization_percent": {"type": ["number", "null"]},
+        "technical_error": {"type": ["string", "null"]}
+      }
+    },
+    "output": {
+      "type": "object",
+      "required": ["path", "duration_s", "video_codec", "audio_codec", "audio_channels", "audio_sample_rate", "file_size_bytes"],
+      "additionalProperties": true
+    },
+    "evaluation": {
+      "type": "object",
+      "required": ["scores", "notes", "method"],
+      "properties": {
+        "scores": {"type": "object"},
+        "notes": {"type": ["string", "null"]},
+        "method": {"type": "array"}
+      }
+    },
+    "findings": {
+      "type": "object",
+      "required": ["observations", "failure_codes", "conclusion", "next_step"],
+      "properties": {
+        "observations": {"type": "array"},
+        "failure_codes": {"type": "array", "items": {"type": "string"}},
+        "conclusion": {"type": ["string", "null"]},
+        "next_step": {"type": ["string", "null"]}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_type", "source_paths", "external_urls"],
+      "properties": {
+        "source_type": {"type": "string"},
+        "source_paths": {"type": "array"},
+        "external_urls": {"type": "array"}
+      }
+    }
+  },
+  "additionalProperties": true
+}

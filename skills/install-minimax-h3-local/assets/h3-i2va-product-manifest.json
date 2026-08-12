@@ -1,0 +1,20 @@
+{
+  "suite": "h3-i2va-product-consistency",
+  "duration": 5,
+  "cases": [
+    {
+      "id": "product_i2va",
+      "category": "studio_product",
+      "format": "official_i2va_structure",
+      "comparison_group": "input_mode",
+      "input_mode": "I2VA",
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.4,
+      "multiple": 32,
+      "first_frame_file": "h3_inputs/product_first_frame.png",
+      "seed": 447182036501229,
+      "output_prefix": "benchmark/H3_product_i2va",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Live-action product demonstration, the exact unbranded product, surface, background, composition, lighting, proportions, materials, and initial state shown in <Picture 1> are preserved. One clearly adult fictional person's right hand enters naturally and remains anatomically consistent. The camera performs a Push In with small amplitude at slow speed as the index finger presses the product's existing single button once; the product changes from off to a clear illuminated state and holds the result for the final two seconds. Keep the exact same base, body, control placement, position, and silhouette established by <Picture 1>. No other action occurs. No cuts, face, extra hands, duplicated products, text, logo, geometry changes, flicker, or object morphing occur.\n\noverall_soundscape: Quiet room tone continues beneath one precise fingertip contact, one soft button click, and a faint electrical onset synchronized with the state change.\n\nnon_diegetic_music: One restrained low electronic pulse followed by a sustained warm synth tone that fades at the end."
+    }
+  ]
+}
