@@ -1,0 +1,4 @@
+interface:
+  display_name: "H3 Production Prompt Compiler"
+  short_description: "Add production constraints and QA to official H3 prompts"
+  default_prompt: "Use $h3-production-prompt-compiler to turn this approved shot contract into a production-ready H3 prompt using the official H3 schema."

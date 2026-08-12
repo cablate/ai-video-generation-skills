@@ -1,6 +1,6 @@
 # H3 runtime operation and benchmarking
 
-This is the single operator reference after installation. It covers start/stop, UI/API proof, H3 mode wiring, step routing, repeatable runs, and optional optimization boundaries. Production planning and delivery tools live in `video-generation`; exact prompt syntax lives in `h3-prompt-writing`.
+This is the single operator reference after installation. It covers start/stop, UI/API proof, H3 mode wiring, step routing, repeatable runs, and optional optimization boundaries. Production planning and delivery tools live in `video-generation`; current prompt syntax comes from MiniMax's official `h3-prompt-writing`, with production constraints from `h3-production-prompt-compiler`.
 
 ## 1. Current proven routes
 
@@ -44,7 +44,7 @@ Require the intended GPU/PyTorch/CUDA, available VRAM, ComfyUI/frontend versions
 1. Open `http://127.0.0.1:8188` and choose Workflows.
 2. Load `MiniMax-H3-5080-stable.json`.
 3. Confirm the graph uses the official files and 864x480, 124 frames, 24fps, 20 steps for the first measured proof.
-4. Insert a valid H3 three-field prompt from `h3-prompt-writing`; keep optional image/video/audio/reference conditioning empty.
+4. Insert a valid H3 three-field prompt from MiniMax's official `h3-prompt-writing`, then apply `h3-production-prompt-compiler` constraints; keep optional image/video/audio/reference conditioning empty.
 5. Queue exactly once. Watch the server log and full GPU/RAM behavior through decode.
 6. Locate the result under the configured ComfyUI output folder.
 7. Decode and validate duration, dimensions, frames, FPS, codecs, stereo channel layout, and sample rate. Playback/semantic review is a separate gate.

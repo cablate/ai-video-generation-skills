@@ -1,6 +1,6 @@
 ---
 name: video-generation
-description: Run a model-agnostic, evidence-driven video production system across T2V/I2V/V2V/editing/reference/continuation, scripts and shot planning, ComfyUI workflow selection, controlled benchmarks, failure diagnosis, audio/speech/music/lip sync, upscaling, multi-shot assembly, and platform delivery. Use when Codex must turn a business or creative brief into controllable approved video rather than merely write one prompt. For MiniMax-H3 runtime use install-minimax-h3-local; for exact H3 prompt syntax use h3-prompt-writing.
+description: Run a model-agnostic, evidence-driven video production system across T2V/I2V/V2V/editing/reference/continuation, scripts and shot planning, ComfyUI workflow selection, controlled benchmarks, failure diagnosis, audio/speech/music/lip sync, upscaling, multi-shot assembly, and platform delivery. Use when Codex must turn a business or creative brief into controllable approved video rather than merely write one prompt. For MiniMax-H3 runtime use install-minimax-h3-local; use MiniMax's official h3-prompt-writing for current syntax and h3-production-prompt-compiler for production constraints and QA.
 ---
 
 # Video Generation Engineering
@@ -10,10 +10,11 @@ Treat this skill as the production operating system. It decides what to make, wh
 ## Three-skill system
 
 - `video-generation`: brief -> production pack/shot contract -> mode/model -> experiment -> approved shots -> edit/audio/upscale/delivery.
-- `h3-prompt-writing`: compiles one approved shot contract into exact H3 T2VA/I2VA/FL2VA/L2VA/Ref2VA syntax.
+- MiniMax official `h3-prompt-writing`: owns current H3 T2VA/I2VA/FL2VA/L2VA/Ref2VA syntax and examples.
+- `h3-production-prompt-compiler`: adds the approved shot contract, forbidden outcomes, reference non-leak roles, A/B invariants, and downstream gates.
 - `install-minimax-h3-local`: inspects/installs/launches/proves the Windows H3 ComfyUI runtime and queues native H3 graphs.
 
-For H3 work, invoke all applicable skills; do not duplicate their responsibilities.
+For H3 work, read `references/official-h3-skills.md`, check that the official prompt Skill is available, and invoke all applicable skills without duplicating responsibilities.
 
 ## Core execution loop
 
